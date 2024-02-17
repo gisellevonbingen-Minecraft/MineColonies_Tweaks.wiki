@@ -91,7 +91,7 @@ Just add elements at Config.
 |-|-|-|-|
 |1|name|X|should be consist of only lowercase alphabet and number and _ ([a-z0-9_])|
 |2|defaultLevel|O|set default tool/mining level for items<br>this value will be use to items are wasn't having level tag<br>should be 0 ~ 5<br>if skipped, default level is defined by `hasVariableMaterials`|
-|3|hasVariableMaterials|O|if skipped, this value will be `false`<br>if `true`, default level is -1 else be 1|
+|3|hasVariableMaterials|O|if skipped, this value will be `false`<br>if `true`, default level be -1 else be 1|
 |4|translationKey|O|if skipped, will be `minecolonies_tweaks.custom_tooltype.TOOL_NAME`
 
 # Tag
