@@ -6,8 +6,6 @@ This will add a new tool for Citizen's work.
 Need RESTART client/server instance.<br>
 Also should client/server must have same data.
 
-And can register item is in `Custom ToolType` using Tag.
-
 # Simplest Example
 
 This is simplest example what add 'knives' tool type.
