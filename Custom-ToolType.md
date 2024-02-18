@@ -3,7 +3,7 @@
 `Custom ToolType` can be declare at common config.<br>
 This will add a new tool for Citizen's work.
 
-Need RESTART client/server instance when `CustomToolType` config changed.<br>
+Need RESTART client/server instance when `Custom ToolType` config changed.<br>
 Also should client/server must have same data.
 
 # Simplest Example
