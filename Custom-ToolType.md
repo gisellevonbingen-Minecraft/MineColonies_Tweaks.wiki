@@ -3,9 +3,6 @@
 `Custom ToolType` can be declare at common config.<br>
 This will add a new tool for Citizen's work.
 
-Need RESTART client/server instance when `Custom ToolType` config changed.<br>
-Also should client/server must have same data.
-
 # Simplest Example
 
 This is simplest example what add 'knives' tool type.
@@ -73,6 +70,9 @@ Skipped explain `Level Tags` for now.
 
 Can declare multiple Custom ToolType.<br>
 Just add elements at Config.
+
+Need RESTART client/server instance when config changed.<br>
+Also should client/server must have same data.
 
 `minecolonies_tweaks-common.toml`
 ```toml
