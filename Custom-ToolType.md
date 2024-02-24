@@ -3,10 +3,11 @@
 `Custom ToolType` can be declare at common config.<br>
 This will add a new tool for Citizen's work.
 
+See the completed example => https://github.com/supernova0102/Colonial-Delight_compat<br>
+
 # Simplest Example
 
-This is simplest example what add 'knives' tool type.<br>
-See the completed example => https://github.com/supernova0102/Colonial-Delight_compat
+This is simplest example what add 'knives' tool type.
 
 1. Declare custom tool type.
 
