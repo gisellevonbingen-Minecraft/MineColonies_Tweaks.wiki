@@ -5,7 +5,7 @@ This will add a new tool for Citizen's work.
 
 # Simplest Example
 
-This is simplest example what add 'knives' tool type.
+This is simplest example what add 'knives' tool type.<br>
 See the completed example => https://github.com/supernova0102/Colonial-Delight_compat
 
 1. Declare custom tool type.
