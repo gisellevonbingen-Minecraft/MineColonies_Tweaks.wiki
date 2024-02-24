@@ -16,7 +16,7 @@ This is simplest example what add 'knives' tool type.
 
 ```
 
-2. Register items to custom tool type.<br>
+2. Create a new tag to register items to custom tool type.<br>
 Skipped explain `Level Tags` for now.
 
 `data.minecolonies_tweaks.tags.items.custom_tools.knives.json`
