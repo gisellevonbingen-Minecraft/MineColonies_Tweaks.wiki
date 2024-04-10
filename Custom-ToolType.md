@@ -21,7 +21,7 @@ This is simplest example what add 'knives' tool type.
 2. Create a new tag to register items to custom tool type.<br>
 Skipped explain `Level Tags` for now.
 
-`data.minecolonies_tweaks.tags.items.custom_tools.knives.json`
+`data/minecolonies_tweaks/tags/items/custom_tools/knives.json`
 ```json
 {
    "values":[
@@ -36,7 +36,7 @@ Skipped explain `Level Tags` for now.
 
 3. Add recipe used added custom tool type.
 
-`data.minecolonies.crafterrecipes.assistantcook.test.json`
+`data/minecolonies/crafterrecipes/assistantcook/test.json`
 ```json
 {
 	"type": "recipe",
@@ -55,7 +55,7 @@ Skipped explain `Level Tags` for now.
 
 4. Add translation
 
-`assets.minecolonies_tweaks.lang.en_us.json`
+`assets/minecolonies_tweaks/lang/en_us.json`
 ```json
 {
     "minecolonies_tweaks.custom_tooltype.knives": "Knives"
@@ -118,7 +118,7 @@ Level range is 0 ~ 5.
 
 ![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/assets/44163945/73507824-5661-4477-aed1-e2720dab23af)
 
-`data.minecolonies_tweaks.tags.items.custom_tools.knives.1.json`
+`data/minecolonies_tweaks/tags/items/custom_tools/knives/1.json`
 ```json
 {
    "values":[
@@ -128,7 +128,7 @@ Level range is 0 ~ 5.
 }
 ```
 
-`data.minecolonies_tweaks.tags.items.custom_tools.knives.3.json`
+`data/minecolonies_tweaks/tags/items.custom_tools/knives/3.json`
 ```json
 {
    "values":[
@@ -137,7 +137,7 @@ Level range is 0 ~ 5.
 }
 ```
 
-`data.minecolonies_tweaks.tags.items.custom_tools.knives.4.json`
+`data/minecolonies_tweaks/tags/items/custom_tools/knives/4.json`
 ```json
 {
    "values":[
