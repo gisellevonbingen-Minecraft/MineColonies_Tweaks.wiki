@@ -1,1 +1,3 @@
-Welcome to the MineColonies_Tweaks wiki!
+# Config
+
+1. [Client Config](Client-Config)
