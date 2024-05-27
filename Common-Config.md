@@ -1,10 +1,10 @@
-# Tools
+# 1. Tools
 
 [See here(Custom ToolType)](Custom-ToolType)
 
-# WorldGens
+# 2. WorldGens
 
-## emptyColoniesGenerationChance
+## 2-1. emptyColoniesGenerationChance
 
 |Name|Value|
 |-|-|
@@ -14,7 +14,7 @@
 
 Probability of abandoned colonies when world generated.
 
-## emptyNetherColoniesGenerationChance
+## 2-2. emptyNetherColoniesGenerationChance
 
 |Name|Value|
 |-|-|
