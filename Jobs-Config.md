@@ -1,6 +1,6 @@
-# Common (Baker, Mixer, Sawmill… etc.)
+# 1. Common (Baker, Mixer, Sawmill… etc.)
 
-## progressMultiplier
+## 1-1. progressMultiplier
 
 |Name|Value|
 |-|-|
@@ -10,7 +10,7 @@
 
 Final craftingTicks = progressMultiplier / craftSkillLevel * hittingTime
 
-## hittingTime
+## 1-2. hittingTime
 
 |Name|Value|
 |-|-|
@@ -20,9 +20,9 @@ Final craftingTicks = progressMultiplier / craftSkillLevel * hittingTime
 
 Final craftingTicks = progressMultiplier / craftSkillLevel * hittingTime
 
-# Sifter
+# 2. Sifter
 
-## progressMultiplier
+## 2-1. progressMultiplier
 
 |Name|Value|
 |-|-|
@@ -32,9 +32,9 @@ Final craftingTicks = progressMultiplier / craftSkillLevel * hittingTime
 
 Final siftingTicks = progressMultiplier - strengthLevel
 
-# Farmer
+# 3. Farmer
 
-## workDelay
+## 3-1. workDelay
 
 |Name|Value|
 |-|-|
@@ -44,7 +44,7 @@ Final siftingTicks = progressMultiplier - strengthLevel
 
 Final delay = workDelay - (skillDivider * staminaLevel)
 
-## skillDivider
+## 3-2. skillDivider
 
 |Name|Value|
 |-|-|
@@ -54,7 +54,7 @@ Final delay = workDelay - (skillDivider * staminaLevel)
 
 Final delay = workDelay - (skillDivider * staminaLevel)
 
-## actionsDoneUntilDumping
+## 3-3. actionsDoneUntilDumping
 
 |Name|Value|
 |-|-|
@@ -64,7 +64,7 @@ Final delay = workDelay - (skillDivider * staminaLevel)
 
 If farmer's harvested count reached to this, farmer will go to dump.
 
-## plantAfterHarvest
+## 3-4. plantAfterHarvest
 
 |Name|Value|
 |-|-|
@@ -73,7 +73,7 @@ If farmer's harvested count reached to this, farmer will go to dump.
 
 Whether plant seed after harvest crop.
 
-## plantAfterHoe 
+## 3-5. plantAfterHoe 
 
 |Name|Value|
 |-|-|
