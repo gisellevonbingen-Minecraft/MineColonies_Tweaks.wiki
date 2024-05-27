@@ -1,6 +1,6 @@
-# GUI
+# 1. GUI
 
-## escToReturn
+## 1-1. escToReturn
 
 |Name|Value|
 |-|-|
@@ -9,7 +9,7 @@
 
 ESC key allows return to previous window.", "Applies at Hut/Citizen inventory and Recipe Teach window and Hire window.
 
-## addCloseButton
+## 1-2. addCloseButton
 
 |Name|Value|
 |-|-|
