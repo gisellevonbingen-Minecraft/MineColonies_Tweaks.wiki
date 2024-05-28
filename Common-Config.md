@@ -8,6 +8,7 @@
 
 |Name|Value|
 |-|-|
+|Version|1.19.2~|
 |Type|double|
 |Default|1.0|
 |Range|0.0 ~ 1.0|
@@ -18,9 +19,9 @@ Probability of abandoned colonies when world generated.
 
 |Name|Value|
 |-|-|
+|Version|1.19.2~|
 |Type|double|
 |Default|1.0|
 |Range|0.0 ~ 1.0|
 
-1.19.2 only.<br>
 Probability of abandoned colonies when world generated.
