@@ -1,9 +1,10 @@
-# 1. Common (Baker, Mixer, Sawmill… etc.)
+# 1. Crafting (Baker, Mixer, Sawmill… etc.)
 
 ## 1-1. progressMultiplier
 
 |Name|Value|
 |-|-|
+|Version|1.19.2~|
 |Type|int|
 |Default|10|
 |Range|0 ~ 2,417,486,647|
@@ -14,11 +15,23 @@ Final craftingTicks = progressMultiplier / craftSkillLevel * hittingTime
 
 |Name|Value|
 |-|-|
+|Version|1.19.2~|
 |Type|int|
 |Default|3|
 |Range|0 ~ 2,417,486,647|
 
 Final craftingTicks = progressMultiplier / craftSkillLevel * hittingTime
+
+## 1-3. decideDelay
+
+|Name|Value|
+|-|-|
+|Version|1.20.1~|
+|Type|int|
+|Default|400|
+|Range|0 ~ 400|
+
+The delay ticks for go to work again after Citizen returned at hut", "This was 0 before 1.20.1.
 
 # 2. Sifter
 
@@ -26,6 +39,7 @@ Final craftingTicks = progressMultiplier / craftSkillLevel * hittingTime
 
 |Name|Value|
 |-|-|
+|Version|1.19.2~|
 |Type|int|
 |Default|50|
 |Range|0 ~ 2,417,486,647|
@@ -38,6 +52,7 @@ Final siftingTicks = progressMultiplier - strengthLevel
 
 |Name|Value|
 |-|-|
+|Version|1.19.2~|
 |Type|int|
 |Default|40|
 |Range|0 ~ 2,417,486,647|
@@ -48,6 +63,7 @@ Final delay = workDelay - (skillDivider * staminaLevel)
 
 |Name|Value|
 |-|-|
+|Version|1.19.2~|
 |Type|double|
 |Default|2.0|
 |Range|1.0 ~ 2,417,486,647.0|
@@ -58,6 +74,7 @@ Final delay = workDelay - (skillDivider * staminaLevel)
 
 |Name|Value|
 |-|-|
+|Version|1.19.2~|
 |Type|int|
 |Default|256|
 |Range|64 ~ 2,417,486,647|
@@ -68,6 +85,7 @@ If farmer's harvested count reached to this, farmer will go to dump.
 
 |Name|Value|
 |-|-|
+|Version|1.19.2~|
 |Type|boolean|
 |Default|true|
 
@@ -77,7 +95,21 @@ Whether plant seed after harvest crop.
 
 |Name|Value|
 |-|-|
+|Version|1.19.2~|
 |Type|boolean|
 |Default|true|
 
 Whether plant seed after hoeing dirt.
+
+# 4. Builder
+
+## 4-1. blockMiningDelayBuff
+
+|Name|Value|
+|-|-|
+|Version|1.20.1~|
+|Type|double|
+|Default|0.5|
+|Range|0.0 ~ 1.0|
+
+Builder's blockMiningDelay = commonBlockingMiningDelay * thisValue
