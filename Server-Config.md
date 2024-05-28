@@ -8,6 +8,7 @@
 
 |Name|Value|
 |-|-|
+|Version|1.19.2~|
 |Type|double|
 |Default|1.0|
 |Range|0.0 ~ 2,147,483,647.0|
@@ -20,6 +21,7 @@ Modify all research speed.
 
 |Name|Value|
 |-|-|
+|Version|1.19.2~|
 |Type|boolean|
 |Default|true|
 
@@ -30,6 +32,7 @@ Also work in field list by sequentially.", "If false, use MineColonies' s method
 
 |Name|Value|
 |-|-|
+|Version|1.19.2~|
 |Type|int|
 |Default|5|
 |Range|5 ~ 15|
