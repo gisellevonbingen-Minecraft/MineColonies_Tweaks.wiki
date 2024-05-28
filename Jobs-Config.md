@@ -31,7 +31,8 @@ Final craftingTicks = progressMultiplier / craftSkillLevel * hittingTime
 |Default|400|
 |Range|0 ~ 400|
 
-The delay ticks for go to work again after Citizen returned at hut", "This was 0 before 1.20.1.
+The delay ticks for go to work again after Citizen returned at hut.<br>
+This was 0 before 1.20.1.
 
 # 2. Sifter
 
