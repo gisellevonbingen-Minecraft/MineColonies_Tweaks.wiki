@@ -37,7 +37,7 @@ Also work in field list by sequentially.", "If false, use MineColonies' s method
 |Default|5|
 |Range|5 ~ 15|
 
-# Citizens
+# Citizen
 
 ## disableMourn
 
