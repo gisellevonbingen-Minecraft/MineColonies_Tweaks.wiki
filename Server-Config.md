@@ -36,3 +36,13 @@ Also work in field list by sequentially.", "If false, use MineColonies' s method
 |Type|int|
 |Default|5|
 |Range|5 ~ 15|
+
+# Citizens
+
+## disableMourn
+
+|Name|Value|
+|-|-|
+|Version|1.19.2~|
+|Type|boolean|
+|Default|false|
