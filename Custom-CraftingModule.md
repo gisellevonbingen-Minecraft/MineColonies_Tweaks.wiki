@@ -1,0 +1,47 @@
+# Summary
+
+`Custom CraftingModule` can be declare at common config.<br>
+This will add 'Crafting Recipes' tab on building.
+
+# Specification
+
+Can declare multiple Custom CraftingModule .<br>
+Just add elements at Config.
+
+Need RESTART client/server instance when config changed.<br>
+Also should client/server must have same data.
+
+`minecolonies_tweaks-common.toml`
+```toml
+[buildings]
+	customCraftingModules= [
+		"{\"name\": \"YOUR_MODULE_NAME_1\", \"buildingId\": \"BUILDING_ID_1\", \"jobId\": \"JOB_ID_1\"}",
+		"{\"name\": \"YOUR_MODULE_NAME_1\", \"buildingId\": \"BUILDING_ID_1\", \"jobId\": \"JOB_ID_2\", \"forceVisible\": true}",
+	]
+```
+
+## Element Specification
+
+|No.|Key|Skippable|Desc.|
+|-|-|-|-|
+|1|name|X|should be consist of only lowercase alphabet and number and _ ([a-z0-9_])|
+|2|buildingId|X|building id what add this module<br>the id where delcared at code on MineColonies and Addon<br>can skip 'minecolonies:'|
+|3|JobId|X|job id what handle this module<br>the id where delcared at code on MineColonies and Addon<br>can skip 'minecolonies:'|
+|4|forceVisible|O|if true, show module tab if recipes are empty<br>if skipped, will be false|
+
+# Example
+`minecolonies_tweaks-common.toml`
+```toml
+[buildings]
+	customCraftingModules = ["{\"name\": \"test\", \"buildingId\": \"farmer\", \"jobId\": \"farmer\", \"forceVisible\": false}"]
+```
+
+Above is meaning this.
+```json
+{
+   "name":"test",
+   "buildingId":"farmer",
+   "jobId":"farmer",
+   "forceVisible":false
+}
+```
