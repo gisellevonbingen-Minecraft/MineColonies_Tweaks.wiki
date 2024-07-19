@@ -3,6 +3,9 @@
 `Custom CraftingModule` can be declare at common config.<br>
 This will add 'Crafting Recipes' tab on building.
 
+Can add recipes using MineColonies's Custom Recipe system.<br>
+Also this module can't teach recipes. Only supports Custom Recipes.
+
 # Specification
 
 Can declare multiple Custom CraftingModule .<br>
@@ -29,6 +32,18 @@ Also should client/server must have same data.
 |3|JobId|X|job id what handle this module.<br>the id where delcared at code on MineColonies and Addon.<br>[MineColonies Code](https://github.com/ldtteam/minecolonies/blob/version/main/src/main/java/com/minecolonies/api/colony/jobs/ModJobs.java)<br>can skip 'minecolonies:'.|
 |4|forceVisible|O|if true, show module tab if recipes are empty.<br>if skipped, will be false.|
 
+# Assets
+
+Add modules are need module icon file and translation.
+
+Icon file is must placed at `'assets/minecolonies/textures/gui/modules/YOUR_MODULE_NAME.png'` in datapack.
+
+Translation path is `'com.minecolonies.coremod.gui.workerhuts.recipe.YOUR_MODULE_NAME'`.
+
+# CustomRecipe Key
+
+If you add custom recipe to this module,
+
 # Example
 `minecolonies_tweaks-common.toml`
 ```toml
@@ -45,3 +60,4 @@ Above is meaning this.
    "forceVisible":false
 }
 ```
+
