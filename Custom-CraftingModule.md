@@ -40,9 +40,13 @@ Icon file is must placed at `'assets/minecolonies/textures/gui/modules/YOUR_MODU
 
 Translation path is `'com.minecolonies.coremod.gui.workerhuts.recipe.YOUR_MODULE_NAME'`.
 
-# CustomRecipe Key
+# Custom Recipe Key
 
-If you add custom recipe to this module,
+If you add custom recipe to this module, add `'crafter'` key on custom recipe json<br>
+The value like `'MODULE_JOB_ID`` + `'_'` + `'MODULE_NAME'`.
+
+e.g.) if job id is `'farmer'` and module name is `'test'`,<br>
+    then `'crafter'` should have value is `'farmer_test'`.
 
 # Example
 `minecolonies_tweaks-common.toml`
