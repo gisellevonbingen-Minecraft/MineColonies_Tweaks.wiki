@@ -24,10 +24,10 @@ Also should client/server must have same data.
 
 |No.|Key|Skippable|Desc.|
 |-|-|-|-|
-|1|name|X|should be consist of only lowercase alphabet and number and _ ([a-z0-9_])|
-|2|buildingId|X|building id what add this module<br>the id where delcared at code on MineColonies and Addon<br>can skip 'minecolonies:'|
-|3|JobId|X|job id what handle this module<br>the id where delcared at code on MineColonies and Addon<br>can skip 'minecolonies:'|
-|4|forceVisible|O|if true, show module tab if recipes are empty<br>if skipped, will be false|
+|1|name|X|should be consist of only lowercase alphabet and number and _. ([a-z0-9_])|
+|2|buildingId|X|building id what add this module.<br>the id where delcared at code on MineColonies and Addon.<br>[MineColonies Code](https://github.com/ldtteam/minecolonies/blob/version/main/src/main/java/com/minecolonies/api/colony/buildings/ModBuildings.java)<br>can skip 'minecolonies:'.|
+|3|JobId|X|job id what handle this module.<br>the id where delcared at code on MineColonies and Addon.<br>[MineColonies Code](https://github.com/ldtteam/minecolonies/blob/version/main/src/main/java/com/minecolonies/api/colony/jobs/ModJobs.java)<br>can skip 'minecolonies:'.|
+|4|forceVisible|O|if true, show module tab if recipes are empty.<br>if skipped, will be false.|
 
 # Example
 `minecolonies_tweaks-common.toml`
