@@ -9,3 +9,7 @@
 
 1. [Custom ToolType](Custom-ToolType)
 1. [Tool Level Tags](Tool-Level-Tags)
+
+# Custom CraftingModule
+
+1. [Custom CraftingModule](Custom-CraftingModule)
