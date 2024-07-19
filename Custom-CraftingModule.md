@@ -36,7 +36,7 @@ Also should client/server must have same data.
 
 Add modules are need module icon file and translation.
 
-Icon file is must placed at `'assets/minecolonies/textures/gui/modules/YOUR_MODULE_NAME.png'` in datapack.
+Icon file is must placed at `'assets/minecolonies/textures/gui/modules/YOUR_MODULE_NAME.png'` in resource pack.
 
 Translation path is `'com.minecolonies.coremod.gui.workerhuts.recipe.YOUR_MODULE_NAME'`.
 
@@ -52,6 +52,7 @@ e.g.) if job id is `'farmer'` and module name is `'test'`,<br>
 
 ## Config file
 
+`minecolonies_tweaks-common.toml`
 ```toml
 [buildings]
 	customCraftingModules = ["{\"name\": \"test\", \"buildingId\": \"farmer\", \"jobId\": \"farmer\", \"forceVisible\": false}"]
@@ -69,6 +70,7 @@ Above is meaning this.
 
 ## Custom recipe file
 
+`data/test/crafterrecipes/biofuel.json`
 ```json
 {
    "type":"recipe",
@@ -86,7 +88,7 @@ Above is meaning this.
 
 ## Assets
 
-Resourcepack file for test.
+Resource pack file for test.
 [test.zip](https://github.com/user-attachments/files/16314318/test.zip)
 
 ## Ingame result
