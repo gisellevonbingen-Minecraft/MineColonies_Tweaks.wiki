@@ -49,7 +49,9 @@ e.g.) if job id is `'farmer'` and module name is `'test'`,<br>
     then `'crafter'` should have value is `'farmer_test'`.
 
 # Example
-`minecolonies_tweaks-common.toml`
+
+## Config file
+
 ```toml
 [buildings]
 	customCraftingModules = ["{\"name\": \"test\", \"buildingId\": \"farmer\", \"jobId\": \"farmer\", \"forceVisible\": false}"]
@@ -64,4 +66,30 @@ Above is meaning this.
    "forceVisible":false
 }
 ```
+
+## Custom recipe file
+
+```json
+{
+   "type":"recipe",
+   "additional-output":[],
+   "crafter":"farmer_test",
+   "inputs":[
+      { "item":"minecraft:wheat" }
+   ],
+   "intermediate":"minecraft:air",
+   "min-building-level":1,
+   "result":"mekanism:bio_fuel",
+   "count":5
+}
+```
+
+## Assets
+
+Resourcepack file for test.
+[test.zip](https://github.com/user-attachments/files/16314318/test.zip)
+
+## Ingame result
+
+![image](https://github.com/user-attachments/assets/25306be2-f436-481c-8688-9c3ec5384a54)
 
