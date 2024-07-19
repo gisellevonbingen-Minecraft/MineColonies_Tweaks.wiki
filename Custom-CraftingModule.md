@@ -6,6 +6,10 @@ This will add 'Crafting Recipes' tab on building.
 Can add recipes using MineColonies's Custom Recipe system.<br>
 Also this module can't teach recipes. Only supports Custom Recipes.
 
+# Important
+
+Need build a new building for added Custom CraftingModule will operate.
+
 # Specification
 
 Can declare multiple Custom CraftingModule .<br>
