@@ -10,6 +10,10 @@
 1. [Custom ToolType](Custom-ToolType)
 1. [Tool Level Tags](Tool-Level-Tags)
 
+# Custom Food Tag
+
+1. [Custom Food Tag](Custom-Food-Tag)
+
 # Custom CraftingModule
 
 1. [Custom CraftingModule](Custom-CraftingModule)
