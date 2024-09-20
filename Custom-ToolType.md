@@ -1,7 +1,7 @@
 # Notice
 
-This page is for 1.19.2 or under 1.20.1-2.35.
-Please See Ver. 2 page if version >= 1.20.1-2.35.
+This page is for 1.19.2 or under 1.20.1-2.35.<br>
+Please See [Ver. 2 Page](Custom-ToolType-(Ver.-2)) if version >= 1.20.1-2.35.
 
 # Summary
 
