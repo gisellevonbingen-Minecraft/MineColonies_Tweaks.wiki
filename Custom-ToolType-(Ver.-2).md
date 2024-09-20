@@ -46,7 +46,7 @@ Also should client/server must have same data.
 |No.|Key|Skippable|Desc.|
 |-|-|-|-|
 |1|name|X|Should be consist of only lowercase alphabet and number and _. ([a-z0-9_])<br><br>also can't duplicated with existing tool types.|
-|2|autoLevelType|O|Set method of how to define tool's level automatically.<br>If skipped, will be 'NONE'<br>See [AutoLevelType](AutoLevelType) fore more detail|
+|2|autoLevelType|O|Set method of how to define tool's level automatically.<br>If skipped, will be 'NONE'<br>See [[AutoLevelType]] fore more detail|
 |3|durabilityBase|O|Uses for `autoLevelType` is `DURABILITY_BASE`|
 |4|defaultLevel|O|Set default tool level<br>If skipped, items not defined tool level are can't be used.|
 |5|translationKey|O|if skipped, will be `minecolonies_tweaks.custom_tooltype.TOOL_NAME`
