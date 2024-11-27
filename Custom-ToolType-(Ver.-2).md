@@ -59,6 +59,7 @@ Also should client/server must have same data.
 |2|VANILLA_ARMOR|Follow item's Armor level<br>If item is not armor, tool level will follow `defaultLevel`|
 |3|VANILLA_TOOL|Follow item's mining level<br>If item does not have tier, will level will follow `defaultLevel`|
 |4|DURABILITY_BASE|Tool level is `item's durability` / `durabilityBase`<br>If item is not damageable, tool level is 5<br>MineColonies's Shield Tool type is works like this.|
+
 [Tool Level Tag](Tool-Level-Tags) can override AutoLevelType
 
 # Tag
