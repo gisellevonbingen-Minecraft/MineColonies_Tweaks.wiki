@@ -99,6 +99,26 @@ Also should client/server must have same data.
 |3|hasVariableMaterials|O|if skipped, this value will be `false`<br>if `true`, default level be -1 else be 1|
 |4|translationKey|O|if skipped, will be `minecolonies_tweaks.custom_tooltype.TOOL_NAME`
 
+# MineColonies' built-in ToolTypes
+
+|Name|Usage|
+|-|-|-|
+|none|None|
+|pickaxe|Pickaxes|
+|shovel|Shovels|
+|axe|Axes|
+|hoe|Hoes|
+|sword|Swords|
+|bow|Bows|
+|rod|Fishing Rods|
+|shears|Shears|
+|shield|Shields|
+|helmet|Helmets|
+|leggings|Leggings|
+|chestplate|Chestplates|
+|boots|Boots|
+|flintandsteel|Flint and steels|
+
 # Tag
 
 See [[here|Tool-Level-Tags]]
