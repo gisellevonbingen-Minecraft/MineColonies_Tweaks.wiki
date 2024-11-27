@@ -102,7 +102,7 @@ Also should client/server must have same data.
 # MineColonies' built-in ToolTypes
 
 |Name|Usage|
-|-|-|-|
+|-|-|
 |none|None|
 |pickaxe|Pickaxes|
 |shovel|Shovels|
