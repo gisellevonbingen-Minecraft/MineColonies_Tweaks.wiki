@@ -10,12 +10,12 @@ This will add a new tool for Citizen's work.
 
 # Config File
 
-Config file path is `'Config/minecolonies_tweaks-custom_tools.json'`.<br>
+Config file path is `'config/minecolonies_tweaks-custom_tools.json'`.<br>
 You can declare custom tool data as Json Object in Json Array.
 
 ## Example
 
-`minecolonies_tweaks-custom_tools.json`
+`config/minecolonies_tweaks-custom_tools.json`
 ```json
 [
 	{
