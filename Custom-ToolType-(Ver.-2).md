@@ -62,6 +62,27 @@ Also should client/server must have same data.
 
 [Tool Level Tag](Tool-Level-Tags) can override AutoLevelType
 
+# MineColonies' built-in ToolTypes
+
+|Name|Usage|AutoLevelType|
+|-|-|-|
+|none|none||NONE, Level is always be -1|
+|pickaxe|Pickaxes|VANILLA_TOOL|
+|shovel|Shovels|VANILLA_TOOL|
+|axe|Axes|VANILLA_TOOL|
+|hoe|Hoes|VANILLA_TOOL|
+|sword|Swords|Base on item's mining level(tier)|
+|bow|Bows|DURABILITY_BASE|
+|rod|Fishing Rods|DURABILITY_BASE|
+|shears|Shears|DURABILITY_BASE|
+|shield|Shields|DURABILITY_BASE|
+|helmet|Helmets|VANILLA_ARMOR|
+|leggings|Leggings|VANILLA_ARMOR|
+|chestplate|Chestplates|VANILLA_ARMOR|
+|boots|Boots|VANILLA_ARMOR|
+|flintandsteel|Flint and steels|DURABILITY_BASE|
+
+
 # Tag
 
 See [[here|Tool-Level-Tags]]
