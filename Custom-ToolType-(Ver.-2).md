@@ -66,7 +66,7 @@ Also should client/server must have same data.
 
 |Name|Usage|AutoLevelType|
 |-|-|-|
-|none|none||NONE, Level is always be -1|
+|none|none|NONE, Level is always be -1|
 |pickaxe|Pickaxes|VANILLA_TOOL|
 |shovel|Shovels|VANILLA_TOOL|
 |axe|Axes|VANILLA_TOOL|
