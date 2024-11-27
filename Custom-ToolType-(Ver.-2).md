@@ -82,7 +82,6 @@ Also should client/server must have same data.
 |boots|Boots|VANILLA_ARMOR|
 |flintandsteel|Flint and steels|DURABILITY_BASE|
 
-
 # Tag
 
 See [[here|Tool-Level-Tags]]
