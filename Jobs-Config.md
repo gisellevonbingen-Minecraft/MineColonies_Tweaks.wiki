@@ -126,4 +126,4 @@ Builder's blockMiningDelay = commonBlockingMiningDelay * thisValue
 |Default|true|
 
 Until now, 'Leaves' were free blocks, and were automatically placed by builders when building.<br>
-If this is off, Builders will requests 'Leaves' on need when build.
+If this is off, Builders will requests 'Leaves' on needed it when build.
