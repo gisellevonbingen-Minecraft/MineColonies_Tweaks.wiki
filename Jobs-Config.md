@@ -114,3 +114,16 @@ Whether plant seed after hoeing dirt.
 |Range|0.0 ~ 1.0|
 
 Builder's blockMiningDelay = commonBlockingMiningDelay * thisValue
+
+# 5. Structure
+
+## 5-1. leavesFree
+
+|Name|Value|
+|-|-|
+|Version|1.19.2~|
+|Type|boolean|
+|Default|true|
+
+Until now, 'Leaves' were free blocks, and were automatically placed by builders when building.
+If this is off, Builders will requests 'Leaves' when it needed on building.
