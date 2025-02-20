@@ -9,6 +9,7 @@
 
 1. [Custom ToolType](Custom-ToolType)
 1. [Tool Level Tags](Tool-Level-Tags)
+1. [Tool Blacklist Tags](Tool-Blacklist-Tags)
 
 # Custom Food Tag
 
