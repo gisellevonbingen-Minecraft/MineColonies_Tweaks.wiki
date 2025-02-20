@@ -21,7 +21,7 @@ If the item have only `common tag`, its tool/mining level is set as default leve
 
 ## Level Tag
 
-Each level tag name is `minecolonies_tweaks.tags.items.custom_tools.TOOL_NAME.LEVEL`.<br>
+Each level tag name is `minecolonies_tweaks/custom_tools/TOOL_NAME/LEVEL`.<br>
 if the item have 'level tag', its tool/mining level is set as `LEVEL` number after `TOOL_NAME` from tag name.
 Level range is 0 ~ 5.
 
