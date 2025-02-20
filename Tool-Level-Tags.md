@@ -7,7 +7,7 @@ The item to registered, even have either one.
 
 ## Common Tag
 
-Common tag name is `minecolonies_tweaks.tags.items.custom_tools.TOOL_NAME`.<br>
+Common tag name is `minecolonies_tweaks.custom_tools.TOOL_NAME`.<br>
 If the item have only `common tag`, its tool/mining level is set as default level.
 
 `data/minecolonies_tweaks/tags/items/custom_tools/TOOL_NAME.json`
