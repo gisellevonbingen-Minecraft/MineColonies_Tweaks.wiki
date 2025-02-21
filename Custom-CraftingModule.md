@@ -74,7 +74,7 @@ Above is meaning this.
 
 ## Custom recipe file
 
-`data/test/crafterrecipes/biofuel.json`
+`data/datapack_name/crafterrecipes/biofuel.json`
 ```json
 {
    "type":"recipe",
