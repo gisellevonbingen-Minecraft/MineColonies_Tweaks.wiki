@@ -21,7 +21,7 @@ Items are tagged below tag added will be add tooltip.
 
 ## Great Food
 
-Item tag `minecolonies_tweaks:decent_food` tagged items have same function like Tier 3 foods.<br>
+Item tag `minecolonies_tweaks:great_food` tagged items have same function like Tier 3 foods.<br>
 (`data/minecolonies_tweaks/tags/items/great_food.json`)<br>
 Colonists will got extra happiness bonus.
 
