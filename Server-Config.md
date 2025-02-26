@@ -50,3 +50,17 @@ Also work in field list by sequentially.", "If false, use MineColonies' s method
 |Version|1.19.2~|
 |Type|boolean|
 |Default|false|
+
+# Mob
+
+## raider
+
+### disableImmunity
+
+|Name|Value|
+|-|-|
+|Version|1.19.2~|
+|Type|boolean|
+|Default|false|
+
+Over time, the raidars becomes immune to environmental damages, this config will disabling it.
