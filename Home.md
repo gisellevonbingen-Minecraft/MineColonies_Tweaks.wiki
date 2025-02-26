@@ -1,6 +1,7 @@
 # Items
 
 1. [Colored Resource Scroll](Colored-Resource-Scroll)
+2. [Resource Scroll Book](Resource-Scroll-Book)
 
 # Configs
 
