@@ -1,4 +1,4 @@
-WIKI is WIP.
+Wiki is WIP.
 
 1. Sneak+Use: Open inventory, you can insert Resource Scroll and Clipboard.
 2. Use: Open scroll/clipboard list.
