@@ -1,5 +1,7 @@
 # Items
 
+1. [Colored Resource Scroll](Colored-Resource-Scroll)
+
 # Configs
 
 1. [Client Config](Client-Config)
