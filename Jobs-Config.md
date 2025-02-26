@@ -127,3 +127,14 @@ Builder's blockMiningDelay = commonBlockingMiningDelay * thisValue
 
 Until now, 'Leaves' were free blocks, and were automatically placed by builders when building.<br>
 If this is off, Builders will requests 'Leaves' on needed it when build.
+
+# 6. Warehouse
+
+## 6-1. couriersPerLevel
+
+|Name|Value|
+|-|-|
+|Version|1.19.2~|
+|Type|integer|
+|Default|2|
+|Range|1 ~ 20|
