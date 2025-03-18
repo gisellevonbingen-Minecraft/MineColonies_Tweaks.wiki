@@ -24,8 +24,8 @@ Placeholder should wrapped by < > to use.
 |effect|Effect's id|your_namespace:effects/example|
 |ownerName|Colony Master's nickname|USERNAME|
 |ownerUUID|Colony Master's UUID|XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX|
-|prev|Effect's strength before research complete|Less than `next`|
-|next|Effect's strength after research complete|Bigger than `prev`|
+|prev|Effect's strength before research complete|Less than `next`<br>0.0, 10.0, etc.|
+|next|Effect's strength after research complete|Bigger than `prev`<br>10.0, 20.0, etc.|
 |delta|Amount of Effect's strength change|`prev` - `next`|
 
 # Example
