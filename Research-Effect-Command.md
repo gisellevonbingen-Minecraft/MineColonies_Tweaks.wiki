@@ -63,4 +63,5 @@ Placeholder should wrapped by < > to use.
 
 |Mod Name|Command|Description|
 |-|-|-|
-|AStages|astages add NICKNAME STAGE_NAME|Unlock player's stage.|
+|-|give <ownerName> minecraft:diamond 1|Gives rewards.|
+|AStages|astages add <ownerName> STAGE_NAME|Unlock player's stage.|
