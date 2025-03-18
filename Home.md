@@ -1,25 +1,29 @@
-# Items
+# 1. Items
 
 1. [Colored Resource Scroll](Colored-Resource-Scroll)
 2. [Resource Scroll Book](Resource-Scroll-Book)
 
-# Configs
+# 2. Configs
 
 1. [Client Config](Client-Config)
 1. [Common Config](Common-Config)
 1. [Server Config](Server-Config)
 1. [Jobs Config](Jobs-Config)
 
-# Custom ToolType
+# 3. ToolType
 
 1. [Custom ToolType](Custom-ToolType)
 1. [Tool Level Tags](Tool-Level-Tags)
 1. [Tool Blacklist Tags](Tool-Blacklist-Tags)
 
-# Custom Food Tag
+# 4. Food
 
 1. [Custom Food Tag](Custom-Food-Tag)
 
-# Custom CraftingModule
+# 5. Building
 
 1. [Custom CraftingModule](Custom-CraftingModule)
+
+# 6. Research
+
+1. [Execute command when research complete](Research-Effect-Command)
