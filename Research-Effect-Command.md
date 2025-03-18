@@ -17,6 +17,8 @@ Please see first: https://minecolonies.com/wiki/tutorials/datapacks/research
 Can enter placeholder at executing command.<br>
 When command executing, they will be replaced to real value.
 
+Placeholder should wrapped by < > to use.
+
 |Key|Value|Example|
 |-|-|-|
 |effect|Effect's id|your_namespace:effects/example|
