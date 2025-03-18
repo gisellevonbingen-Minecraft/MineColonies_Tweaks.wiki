@@ -1,14 +1,14 @@
-# 1. Items
-
-1. [Colored Resource Scroll](Colored-Resource-Scroll)
-2. [Resource Scroll Book](Resource-Scroll-Book)
-
-# 2. Configs
+# 1. Configs
 
 1. [Client Config](Client-Config)
 1. [Common Config](Common-Config)
 1. [Server Config](Server-Config)
 1. [Jobs Config](Jobs-Config)
+
+# 2. Items
+
+1. [Colored Resource Scroll](Colored-Resource-Scroll)
+2. [Resource Scroll Book](Resource-Scroll-Book)
 
 # 3. ToolType
 
