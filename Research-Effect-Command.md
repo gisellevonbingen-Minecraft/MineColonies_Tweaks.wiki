@@ -58,3 +58,9 @@ Placeholder should wrapped by < > to use.
     ]
 }
 ```
+
+# Known Usages
+
+|Mod Name|Command|Description|
+|-|-|-|
+|AStages|astages add NICKNAME STAGE_NAME|Unlock player's stage.|
