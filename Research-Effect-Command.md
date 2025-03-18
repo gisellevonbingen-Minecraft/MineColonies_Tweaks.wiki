@@ -7,10 +7,10 @@ That command will be executed when research is completed.
 
 Please see first: https://minecolonies.com/wiki/tutorials/datapacks/research
 
-|Key|Type|Default Value|Note|
+|Key|Type|Default Value|Description|
 |-|-|-|-|
 |command|String|`null`|Command to execute.<br>If this is skipped, don't executes command.|
-|offlineRunnable|Boolean|false|Whether execute when colony master is offline|
+|offlineRunnable|Boolean|`false`|Whether can execute when colony master is offline.<br>`true`: executed command immediately.<br>`false`: executed when colony master be online.|
 
 # Placeholder
 
