@@ -7,8 +7,8 @@ And also can use `tweaks_mc`.
 
 |Name|Description|
 |-|-|
-|[citizens](commands#category---citizens)|Commands about Citizen|
-|[researches](commands#category---researches)|Commands about Research|
+|[citizens](#category---citizens)|Commands about Citizen|
+|[researches](#category---researches)|Commands about Research|
 
 # Category - Citizens
 
