@@ -70,3 +70,13 @@ Colonists will reset unhappiness timer.<br>
 ```
 ![image](https://github.com/user-attachments/assets/77102dd3-c1f7-4082-b108-15248a8aaa63)
 
+`data/minecolonies_tweaks/tags/items/fine_food.json`
+```json
+{
+	"values": [
+		"minecraft:apple"
+	]
+}
+```
+![image](https://github.com/user-attachments/assets/0f957af5-ce5b-4440-9ef1-418c55bea5ce)
+
