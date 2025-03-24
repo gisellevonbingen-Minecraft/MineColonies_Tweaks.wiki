@@ -38,15 +38,11 @@ Item tag `minecolonies_tweaks:decent_food` tagged items have same function like 
 (`data/minecolonies_tweaks/tags/items/decent_food.json`)<br>
 Colonists will reset unhappiness timer.<br>
 
-`great_food` tagged items are automatically included here.
-
 ## Tier 1 - Fine Food
 
 Item tag `minecolonies_tweaks:find_food` tagged items have same function like Tier 1 foods.<br>
 (`data/minecolonies_tweaks/tags/items/find_food.json`)<br>
 Colonists will reset unhappiness timer.<br>
-
-`great_food` and `decent_food` tagged items are automatically included here.
 
 # Examples
 
