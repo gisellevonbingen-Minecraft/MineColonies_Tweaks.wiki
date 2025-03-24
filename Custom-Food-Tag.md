@@ -19,19 +19,34 @@ Using Custom Food Tag can foods are have function like tiered food.
 
 Items are tagged below tag added will be add tooltip.
 
-## Great Food
+|Tag|Food Tier|
+|-|-|
+|minecolonies_tweaks:great_food|3|
+|minecolonies_tweaks:decent_food|2|
+|minecolonies_tweaks:fine_food|1|
+|-|0|
+
+## Tier 3 - Great Food
 
 Item tag `minecolonies_tweaks:great_food` tagged items have same function like Tier 3 foods.<br>
 (`data/minecolonies_tweaks/tags/items/great_food.json`)<br>
 Colonists will got extra happiness bonus.
 
-## Decent Food
+## Tier 2 - Decent Food
 
-Item tag `minecolonies_tweaks:decent_food` tagged items have same function like Tier 1 foods.<br>
+Item tag `minecolonies_tweaks:decent_food` tagged items have same function like Tier 2 foods.<br>
 (`data/minecolonies_tweaks/tags/items/decent_food.json`)<br>
 Colonists will reset unhappiness timer.<br>
 
 `great_food` tagged items are automatically included here.
+
+## Tier 1 - Fine Food
+
+Item tag `minecolonies_tweaks:find_food` tagged items have same function like Tier 1 foods.<br>
+(`data/minecolonies_tweaks/tags/items/find_food.json`)<br>
+Colonists will reset unhappiness timer.<br>
+
+`great_food` and `decent_food` tagged items are automatically included here.
 
 # Examples
 
@@ -53,4 +68,5 @@ Colonists will reset unhappiness timer.<br>
 	]
 }
 ```
-![image](https://github.com/user-attachments/assets/cd8e4575-1d29-4573-a841-154aef1ee825)
+![image](https://github.com/user-attachments/assets/77102dd3-c1f7-4082-b108-15248a8aaa63)
+
