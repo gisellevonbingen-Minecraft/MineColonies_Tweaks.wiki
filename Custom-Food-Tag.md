@@ -20,7 +20,7 @@ Using Custom Food Tag can foods are have function like tiered food.
 Items are tagged below tag added will be add tooltip.
 
 |Tag|Food Tier|Example|
-|-|-|-|
+|-|-:|-|
 |minecolonies_tweaks:great_food|3|[fine_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/fine_food.json)|
 |minecolonies_tweaks:decent_food|2|[decent_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/decent_food.json)|
 |minecolonies_tweaks:fine_food|1|[great_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/great_food.json)|
