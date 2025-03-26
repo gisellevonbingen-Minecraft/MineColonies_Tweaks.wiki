@@ -35,4 +35,6 @@ Check the tooltip on food items.<br>
 
 # 7. Research
 
+Ignore all conditions if player is creative mode.
+
 1. [Execute command when research complete](Research-Effect-Command)
