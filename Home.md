@@ -22,6 +22,9 @@
 
 # 5. Food
 
+Remove saturation nerf Minecraft's cooked foods.<br>
+And you can give function like MineColonies food to foods.<br>
+
 1. [Custom Food Tag](Custom-Food-Tag)
 
 # 6. Building
