@@ -21,4 +21,7 @@ And also can use `tweaks_mc`.
 
 |Grammar|Description|Fully example|
 |-|-|-|
-|clear <COLONY_ID>|Cancel all researches in progress.<br>And undo all researches in complete.|/tweaks_mc researches clear 1|
+|reset <COLONY_ID>|Cancel all researches in progress.<br>And undo all researches in complete.|/tweaks_mc researches reset 1|
+|reset <COLONY_ID> <BRANCH_NAME>|Cancel all researches of branch in progress.<br>And undo all researches of branch in complete.|/tweaks_mc researches reset 1 minecolonies:civilian|
+|complete <COLONY_ID>|Complete all researches.|/tweaks_mc researches complete 1|
+|complete <COLONY_ID> <BRANCH_NAME>|Complete all researches of branch.|/tweaks_mc researches complete 1 minecolonies:civilian|
