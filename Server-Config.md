@@ -19,6 +19,16 @@
 
 Modify all research speed.
 
+## ignoreConstraints
+
+|Name|Value|
+|-|-|
+|Version|1.19.2~|
+|Type|boolean|
+|Default|false|
+
+Can be research multiple 6 depth, ignore limitation of choose only one.
+
 # Field
 
 ## newRetrieveMethod
