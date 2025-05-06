@@ -12,7 +12,8 @@
 # 3. Items
 
 1. [Colored Resource Scroll](Colored-Resource-Scroll)
-2. [Resource Scroll Book](Resource-Scroll-Book)
+2. [Inventory Scroll](Inventory-Scroll)
+3. [Resource Scroll Book](Resource-Scroll-Book)
 
 # 4. ToolType
 
