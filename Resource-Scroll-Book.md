@@ -10,6 +10,7 @@
 
 |Number|Name|
 |-:|-|
-|1|Resource Scroll|
-|2|Clipboard|
-|3|Colony Map|
+|1|Resource Scrolls|
+|2|Inventory Scrolls|
+|3|Clipboard|
+|4|Colony Map|
