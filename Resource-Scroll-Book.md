@@ -11,6 +11,6 @@
 |Number|Name|
 |-:|-|
 |1|Resource Scrolls|
-|2|Inventory Scrolls|
+|2|[Inventory Scrolls](Inventory-Scroll)|
 |3|Clipboard|
 |4|Colony Map|
