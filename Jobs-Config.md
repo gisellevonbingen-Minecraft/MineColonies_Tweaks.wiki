@@ -1,3 +1,38 @@
+# 0. Common
+
+## 0-1. blockMiningDelay
+
+|Name|Value|
+|-|-|
+|Version|1.20.1~|
+|Type|int|
+|Default|500|
+|Range|0 ~ 2,417,486,647|
+
+Revive the config removed in 1.20.1.
+
+## 0-1. blockBuildingDelay
+
+|Name|Value|
+|-|-|
+|Version|1.20.1~|
+|Type|int|
+|Default|15|
+|Range|0 ~ 2,417,486,647|
+
+Revive the config removed in 1.20.1.
+
+## 0-2. menuPerLevel
+
+|Name|Value|
+|-|-|
+|Version|1.20.1~|
+|Type|int|
+|Default|5|
+|Range|0 ~ 2,417,486,647|
+
+For restaurant and nether worker.
+
 # 1. Crafting (Baker, Mixer, Sawmill… etc.)
 
 ## 1-1. progressMultiplier
