@@ -173,3 +173,17 @@ If this is off, Builders will requests 'Leaves' on needed it when build.
 |Type|integer|
 |Default|2|
 |Range|1 ~ 20|
+
+# 7. Dyer
+
+## 7-1. dyerDisableBleaching
+
+|Name|Value|
+|-|-|
+|Version|1.19.2~|
+|Type|bool|
+|Default|true|
+
+MineColonies vanilla behavior is `false`.<br>
+Disables wool bleaching to avoid wool loop crafting.<br>
+To take effect it requires using the command `/mc colony requestsystem-reset-all`
