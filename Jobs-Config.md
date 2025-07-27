@@ -187,3 +187,5 @@ If this is off, Builders will requests 'Leaves' on needed it when build.
 MineColonies vanilla behavior is `false`.<br>
 Disables wool bleaching to avoid wool loop crafting.<br>
 To take effect it requires using the command `/mc colony requestsystem-reset-all`
+
+<img width="324" height="348" alt="image" src="https://github.com/user-attachments/assets/be5d2e4b-39c8-4204-85d6-87841905dc60" />
