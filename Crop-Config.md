@@ -4,7 +4,7 @@
 |-|-|
 |Version|1.20.1~|
 |Type|boolean|
-|Default|false|
+|Default|true|
 
 **Caution: if change this, all planted MineColonies crops when before are will break into item.**<br>
 If true, MineColonies crops are can be planted at vanilla Farmland.
@@ -15,21 +15,10 @@ If true, MineColonies crops are can be planted at vanilla Farmland.
 |-|-|
 |Version|1.20.1~|
 |Type|boolean|
-|Default|false|
+|Default|true|
 
 Some MineColonies crops require to matach biome for be planted.<br>
 If this true, ignore it.
-
-## canPlayerPlant
-
-|Name|Value|
-|-|-|
-|Version|1.20.1~|
-|Type|boolean|
-|Default|false|
-
-Player can be plant MineColonies crops.<br>
-On correct farmland.
 
 ## canPerformBonemeal
 
