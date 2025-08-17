@@ -12,5 +12,6 @@
 |-:|-|
 |1|Resource Scrolls|
 |2|[Inventory Scrolls](Inventory-Scroll)|
-|3|Clipboard|
-|4|Colony Map|
+|3|[University Scrolls](University -Scroll)|
+|4|Clipboard|
+|5|Colony Map|
