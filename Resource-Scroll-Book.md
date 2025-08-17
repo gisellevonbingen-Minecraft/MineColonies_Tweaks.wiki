@@ -4,7 +4,7 @@
 2. Use: Open list gui.
 3. Shortcut and Curios supported!
 
-![image](https://github.com/user-attachments/assets/cc2fbbb5-fdd2-435e-baa0-a4ec9612c60a)
+<img width="990" height="456" alt="image" src="https://github.com/user-attachments/assets/2abc1a84-e1ba-4cc2-9771-5863fd18b048" />
 
 # Supported Items
 
@@ -12,6 +12,6 @@
 |-:|-|
 |1|Resource Scrolls|
 |2|[Inventory Scrolls](Inventory-Scroll)|
-|3|[University Scrolls](University -Scroll)|
+|3|[University Scrolls](University-Scroll)|
 |4|Clipboard|
 |5|Colony Map|
