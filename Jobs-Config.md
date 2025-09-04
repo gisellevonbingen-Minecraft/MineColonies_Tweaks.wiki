@@ -137,22 +137,9 @@ Whether plant seed after harvest crop.
 
 Whether plant seed after hoeing dirt.
 
-# 4. Builder
+# 4. Structure
 
-## 4-1. blockMiningDelayBuff
-
-|Name|Value|
-|-|-|
-|Version|1.20.1~|
-|Type|double|
-|Default|0.5|
-|Range|0.0 ~ 1.0|
-
-Builder's blockMiningDelay = commonBlockingMiningDelay * thisValue
-
-# 5. Structure
-
-## 5-1. leavesFree
+## 4-1. leavesFree
 
 |Name|Value|
 |-|-|
@@ -163,9 +150,9 @@ Builder's blockMiningDelay = commonBlockingMiningDelay * thisValue
 Until now, 'Leaves' were free blocks, and were automatically placed by builders when building.<br>
 If this is off, Builders will requests 'Leaves' on needed it when build.
 
-# 6. Warehouse
+# 5. Warehouse
 
-## 6-1. couriersPerLevel
+## 5-1. couriersPerLevel
 
 |Name|Value|
 |-|-|
@@ -174,9 +161,9 @@ If this is off, Builders will requests 'Leaves' on needed it when build.
 |Default|2|
 |Range|1 ~ 20|
 
-# 7. Dyer
+# 6. Dyer
 
-## 7-1. dyerDisableBleaching
+## 6-1. dyerDisableBleaching
 
 |Name|Value|
 |-|-|
