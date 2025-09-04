@@ -11,8 +11,8 @@
 |Number|Name|
 |-:|-|
 |1|Resource Scrolls|
-|2|[Inventory Scrolls](Inventory-Scroll)|
-|3|[University Scrolls](University-Scroll)|
-|4|Clipboard|
-|5|Colony Map|
-|6|Quest Log|
+|2|Clipboard|
+|3|Colony Map|
+|4|Quest Log|
+|5|[Inventory Scrolls](Inventory-Scroll)|
+|6|[University Scrolls](University-Scroll)|
