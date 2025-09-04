@@ -15,3 +15,4 @@
 |3|[University Scrolls](University-Scroll)|
 |4|Clipboard|
 |5|Colony Map|
+|6|Quest Log|
