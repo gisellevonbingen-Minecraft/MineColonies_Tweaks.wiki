@@ -11,7 +11,7 @@
 
 Revive the config removed in 1.20.1.
 
-## 0-1. blockBuildingDelay
+## 0-2. blockBuildingDelay
 
 |Name|Value|
 |-|-|
@@ -22,7 +22,7 @@ Revive the config removed in 1.20.1.
 
 Revive the config removed in 1.20.1.
 
-## 0-2. menuPerLevel
+## 0-3. menuPerLevel
 
 |Name|Value|
 |-|-|
@@ -33,7 +33,7 @@ Revive the config removed in 1.20.1.
 
 For restaurant and nether worker.
 
-## 0-3. disableLeisure
+## 0-4. disableLeisure
 
 |Name|Value|
 |-|-|
