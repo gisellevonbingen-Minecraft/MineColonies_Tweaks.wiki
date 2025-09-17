@@ -33,6 +33,16 @@ Revive the config removed in 1.20.1.
 
 For restaurant and nether worker.
 
+## 0-3. disableLeisure
+
+|Name|Value|
+|-|-|
+|Version|1.20.1~|
+|Type|bool|
+|Default|true|
+
+Disables the citizen's leisure.
+
 # 1. Crafting (Baker, Mixer, Sawmill… etc.)
 
 ## 1-1. progressMultiplier
