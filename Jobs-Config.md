@@ -186,3 +186,112 @@ Disables wool bleaching to avoid wool loop crafting.<br>
 To take effect it requires using the command `/mc colony requestsystem-reset-all`
 
 <img width="324" height="348" alt="image" src="https://github.com/user-attachments/assets/be5d2e4b-39c8-4204-85d6-87841905dc60" />
+
+7. Undertaker
+
+## 7-1. resurrectTotemBreakChance
+
+|Name|Value|
+|-|-|
+|Version|1.19.2~|
+|Type|double|
+|Default|0.01|
+|Range|0.0 ~ 1.0|
+
+The totem breaking chance when undertaker doing Resurrect.
+
+## 7-2. Resurrect Chance
+
+`resurrectChance` = `totemChance` + (buiding's level * `buildingLevelWeight`) + (worker's mana * `manaLevelWeight`)
+
+### 7-2-1. totemSingleChance
+
+|Name|Value|
+|-|-|
+|Version|1.19.2~|
+|Type|double|
+|Default|0.05|
+|Range|0.0 ~ 1.0|
+
+Resurrect chance when undertaker having 1 totem.
+
+### 7-2-2. totemMultipleChance
+
+|Name|Value|
+|-|-|
+|Version|1.19.2~|
+|Type|double|
+|Default|0.075|
+|Range|0.0 ~ 1.0|
+
+Resurrect chance bonus when undertaker having 2 and over totems.
+
+### 7-2-2. totemMultipleChance
+
+|Name|Value|
+|-|-|
+|Version|1.19.2~|
+|Type|double|
+|Default|0.075|
+|Range|0.0 ~ 1.0|
+
+Resurrect chance bonus when undertaker having 2 and over totems.
+
+### 7-2-3. buildingLevelWeight
+
+|Name|Value|
+|-|-|
+|Version|1.19.2~|
+|Type|double|
+|Default|0.005|
+|Range|0.0 ~ 1.0|
+
+Resurrect chance bonus per building level.
+
+### 7-2-4. manaLevelWeight
+
+|Name|Value|
+|-|-|
+|Version|1.19.2~|
+|Type|double|
+|Default|0.00125|
+|Range|0.0 ~ 1.0|
+
+Resurrect chance bonus per undertaker's mana level.
+
+## 7-3. Resurrect Chance Cap
+
+`resurrectChanceCap` = `totemChance` + `base` + (Mystical Site's level * `mysticalLevelWeight`)
+
+### 7-3-1. disable
+
+|Name|Value|
+|-|-|
+|Version|1.19.2~|
+|Type|bool|
+|Default|true|
+
+Disables the `Resurrect Chance Cap`.<br>MineColonies's default was `false`
+
+
+### 7-3-2. base
+
+|Name|Value|
+|-|-|
+|Version|1.19.2~|
+|Type|double|
+|Default|0.025|
+|Range|0.0 ~ 1.0|
+
+The default chance for cap.
+
+### 7-3-3. mysticalLevelWeight
+
+|Name|Value|
+|-|-|
+|Version|1.19.2~|
+|Type|double|
+|Default|0.01|
+|Range|0.0 ~ 1.0|
+
+Resurrect chance cap bonus per Mystical Site's level.
