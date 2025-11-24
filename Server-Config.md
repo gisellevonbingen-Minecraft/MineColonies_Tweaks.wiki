@@ -46,10 +46,12 @@ Also work in field list by sequentially.", "If false, use MineColonies' s method
 
 |Name|Value|
 |-|-|
-|Version|1.19.2~|
+|Version|1.19.2|
 |Type|int|
 |Default|5|
 |Range|5 ~ 15|
+
+1.20.1 and upper version's MineColonies's default value is 20.
 
 # Citizen
 
