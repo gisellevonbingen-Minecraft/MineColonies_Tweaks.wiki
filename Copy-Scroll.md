@@ -5,4 +5,4 @@ And use on other Building to paste them.<br>
 
 The `Copy Scroll` works like Mekanism's `Configuration Card` and Thermal Series's `Redprint`.<br>
 The 'Crafting Recipes' is not copied, because `MineColonies` does not supported load balancing.<br>
-Supported data is 'Saplings', 'Menu', 'Fuel', 'Minimum Stock', 'Hostiles' and etc.
+Supported data are 'Saplings', 'Menu', 'Fuel', 'Minimum Stock', 'Hostiles' and etc.
