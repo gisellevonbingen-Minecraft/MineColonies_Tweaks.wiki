@@ -16,6 +16,8 @@ And also can use `tweaks_mc`.
 |-|-|-|
 |saturation full <COLONY_ID> <CITIZEN_ID>|Set citizen's saturation full|/tweaks_mc citizens saturation full 1 1|
 |saturation empty <COLONY_ID> <CITIZEN_ID>|Set citizen's saturation empty|/tweaks_mc citizens saturation empty 1 1|
+|disease cure <COLONY_ID> <CITIZEN_ID>|Cure citizen's disease|/tweaks_mc citizens disease cure 1 1|
+|disease set <DISEASE_NAME> <COLONY_ID> <CITIZEN_ID>|Set citizen's disease|/tweaks_mc citizens disease set minecolonies:influenza 1 1|
 
 # Category - Researches
 
