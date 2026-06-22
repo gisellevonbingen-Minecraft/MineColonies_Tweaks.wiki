@@ -1,3 +1,5 @@
+# DELETED FEATURE
+
 # Summary
 
 In MineColonies, food are separated to 4 grades.
