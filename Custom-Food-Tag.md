@@ -1,5 +1,7 @@
 # DELETED FEATURE
 
+From MineColonies update, this feature been deleted.
+
 # Summary
 
 In MineColonies, food are separated to 4 grades.
