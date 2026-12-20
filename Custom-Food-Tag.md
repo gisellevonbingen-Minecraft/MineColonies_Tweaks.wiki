@@ -11,43 +11,40 @@ In MineColonies, food are separated to 4 grades.
 Some foods added from MineColonies are have tier, and there have special bonus.<br>
 Other foods are no tier.<br>
 
-When colonists eat Tier 3 foods, they will got extra happiness bonus.<br>
-When colonists eat Tier 1~2 foods, they will reset unhappiness timer.<br>
-
-Using Custom Food Tag can foods are have function like tiered food.
+Custom food tags assign a MineColonies food tier to eligible foods.<br>
+When colonists eat tagged food, it counts toward the quality of their recent diet and restores twice as much saturation as the same food would without the tag.<br>
+The assigned tier also affects dining hall menu and residence upgrade warnings.
 
 # Tags
 
 Items are tagged below tag added will be add tooltip.
 
-|Tag|Food Tier|Example|
-|-|-:|-|
-|minecolonies_tweaks:great_food|3|[great_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/great_food.json)|
-|minecolonies_tweaks:decent_food|2|[decent_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/decent_food.json)|
-|minecolonies_tweaks:fine_food|1|[fine_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/fine_food.json)|
-|-|0|-|
+|Tag|Food Tier|1.20.1 Tag File|1.21.1 Tag File|
+|-|-:|-|-|
+|minecolonies_tweaks:great_food|3|[great_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/great_food.json)|[great_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.21.1/src/main/resources/data/minecolonies_tweaks/tags/item/great_food.json)|
+|minecolonies_tweaks:decent_food|2|[decent_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/decent_food.json)|[decent_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.21.1/src/main/resources/data/minecolonies_tweaks/tags/item/decent_food.json)|
+|minecolonies_tweaks:fine_food|1|[fine_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/fine_food.json)|[fine_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.21.1/src/main/resources/data/minecolonies_tweaks/tags/item/fine_food.json)|
+|-|0|-|-|
 
 ## Tier 3 - Great Food
 
-Item tag `minecolonies_tweaks:great_food` tagged items have same function like Tier 3 foods.<br>
-(`data/minecolonies_tweaks/tags/items/great_food.json`)<br>
-Colonists will got extra happiness bonus.
+Item tag `minecolonies_tweaks:great_food`.
+
+Eating Tier 3 food also grants a temporary happiness bonus.
 
 ## Tier 2 - Decent Food
 
-Item tag `minecolonies_tweaks:decent_food` tagged items have same function like Tier 2 foods.<br>
-(`data/minecolonies_tweaks/tags/items/decent_food.json`)<br>
-Colonists will reset unhappiness timer.<br>
+Item tag `minecolonies_tweaks:decent_food`.
 
 ## Tier 1 - Fine Food
 
-Item tag `minecolonies_tweaks:fine_food` tagged items have same function like Tier 1 foods.<br>
-(`data/minecolonies_tweaks/tags/items/fine_food.json`)<br>
-Colonists will reset unhappiness timer.<br>
+Item tag `minecolonies_tweaks:fine_food`.
 
 # Examples
 
-`data/minecolonies_tweaks/tags/items/great_food.json`
+- 1.20.1 — `data/minecolonies_tweaks/tags/items/great_food.json`
+- 1.21.1 — `data/minecolonies_tweaks/tags/item/great_food.json`
+
 ```json
 {
 	"values": [
@@ -57,7 +54,9 @@ Colonists will reset unhappiness timer.<br>
 ```
 ![image](https://github.com/user-attachments/assets/63a030e6-31b9-4549-ac54-cc6fc519b7e2)
 
-`data/minecolonies_tweaks/tags/items/decent_food.json`
+- 1.20.1 — `data/minecolonies_tweaks/tags/items/decent_food.json`
+- 1.21.1 — `data/minecolonies_tweaks/tags/item/decent_food.json`
+
 ```json
 {
 	"values": [
@@ -67,7 +66,9 @@ Colonists will reset unhappiness timer.<br>
 ```
 ![image](https://github.com/user-attachments/assets/77102dd3-c1f7-4082-b108-15248a8aaa63)
 
-`data/minecolonies_tweaks/tags/items/fine_food.json`
+- 1.20.1 — `data/minecolonies_tweaks/tags/items/fine_food.json`
+- 1.21.1 — `data/minecolonies_tweaks/tags/item/fine_food.json`
+
 ```json
 {
 	"values": [
