@@ -41,8 +41,8 @@ Colonists will reset unhappiness timer.<br>
 
 ## Tier 1 - Fine Food
 
-Item tag `minecolonies_tweaks:find_food` tagged items have same function like Tier 1 foods.<br>
-(`data/minecolonies_tweaks/tags/items/find_food.json`)<br>
+Item tag `minecolonies_tweaks:fine_food` tagged items have same function like Tier 1 foods.<br>
+(`data/minecolonies_tweaks/tags/items/fine_food.json`)<br>
 Colonists will reset unhappiness timer.<br>
 
 # Examples
