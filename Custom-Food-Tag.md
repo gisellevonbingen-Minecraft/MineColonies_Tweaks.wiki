@@ -1,6 +1,3 @@
-# DELETED FEATURE
-
-From MineColonies update, this feature been deleted.
 
 # Summary
 
