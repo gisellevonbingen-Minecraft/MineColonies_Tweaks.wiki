@@ -23,11 +23,20 @@
 1. [Tool Level Tags](Tool-Level-Tags)
 1. [Tool Blacklist Tags](Tool-Blacklist-Tags)
 
-# 5. Building
+# 5. Food
+
+Remove saturation nerf Minecraft's cooked foods.<br>
+Check the tooltip on food items.<br>
+[Tier 3](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/great_food.json), [Tier 2](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/decent_food.json), 
+[Tier 1](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/fine_food.json), 
+
+1. [Custom Food Tag](Custom-Food-Tag)
+
+# 6. Building
 
 1. [Custom CraftingModule](Custom-CraftingModule)
 
-# 6. Research
+# 7. Research
 
 Ignore all conditions if player is creative mode.
 
