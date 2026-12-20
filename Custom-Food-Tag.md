@@ -19,26 +19,12 @@ The assigned tier also affects dining hall menu and residence upgrade warnings.
 
 Items are tagged below tag added will be add tooltip.
 
-|Tag|Food Tier|1.20.1 Tag File|1.21.1 Tag File|
-|-|-:|-|-|
-|minecolonies_tweaks:great_food|3|[great_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/great_food.json)|[great_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.21.1/src/main/resources/data/minecolonies_tweaks/tags/item/great_food.json)|
-|minecolonies_tweaks:decent_food|2|[decent_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/decent_food.json)|[decent_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.21.1/src/main/resources/data/minecolonies_tweaks/tags/item/decent_food.json)|
-|minecolonies_tweaks:fine_food|1|[fine_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/fine_food.json)|[fine_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.21.1/src/main/resources/data/minecolonies_tweaks/tags/item/fine_food.json)|
-|-|0|-|-|
-
-## Tier 3 - Great Food
-
-Item tag `minecolonies_tweaks:great_food`.
-
-Eating Tier 3 food also grants a temporary happiness bonus.
-
-## Tier 2 - Decent Food
-
-Item tag `minecolonies_tweaks:decent_food`.
-
-## Tier 1 - Fine Food
-
-Item tag `minecolonies_tweaks:fine_food`.
+|Tag|Food Tier|1.20.1 Tag File|1.21.1 Tag File|Additional Effect|
+|-|-|-|-|-|
+|`minecolonies_tweaks:great_food`|3 — Great Food|[great_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/great_food.json)|[great_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.21.1/src/main/resources/data/minecolonies_tweaks/tags/item/great_food.json)|Eating this food grants a temporary happiness bonus.|
+|`minecolonies_tweaks:decent_food`|2 — Decent Food|[decent_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/decent_food.json)|[decent_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.21.1/src/main/resources/data/minecolonies_tweaks/tags/item/decent_food.json)|—|
+|`minecolonies_tweaks:fine_food`|1 — Fine Food|[fine_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.20.1/src/main/resources/data/minecolonies_tweaks/tags/items/fine_food.json)|[fine_food.json](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/blob/1.21.1/src/main/resources/data/minecolonies_tweaks/tags/item/fine_food.json)|—|
+|—|0|—|—|—|
 
 # Examples
 
